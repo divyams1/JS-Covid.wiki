@@ -21,6 +21,7 @@ COVID-19 is a disease that has disrupted the way all of us have lived; however, 
 * The backend logic and API calls would be made with Javascript and the data visualization would be done with the D3 library.
 
 # Wireframes 
+![alt-text](https://gyazo.com/884eee5928e5cd6ee80637db61fbd81f)
 The app would contain a central box that would display and render the data to the user. On top of the box, there would be three dropdowns that could allow a user to choose a specific state, display a COVID19 metric ( total number of cases, deaths, hospitalizations etc.) , or a metric of poverty. Under the central box, there would be a display that would contain a legend or key to read the heatmap that is rendered or legend for the graphs that are rendered.
 
 # Timeline 
